@@ -1,0 +1,11 @@
+# Dữ liệu thật của shop - không đưa lên GitHub
+data/
+backup/
+
+# Rác của hệ điều hành / trình soạn thảo
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.log
+node_modules/
